@@ -26,11 +26,12 @@
 > ****操作****：git config --global http.postBuffer 524288000  
 ### Makedowm
 * #### Makedowm 基本语法
-> 基础语法：https://github.com/mimvp/mimvp-markdown-syntax
-> 部分进阶：https://help.github.com/articles/working-with-advanced-formatting/
+> 基础语法：https://github.com/mimvp/mimvp-markdown-syntax  
+> 部分进阶：https://help.github.com/articles/working-with-advanced-formatting/  
 * #### 无法定位本文件内锚点
 > ****原因****：每一个标题都是一个锚点，标题中的英文字母都被转化为小写了  
-> ****操作****：将英文大写改为小写
+> ****解决****：https://www.jianshu.com/p/baa5aaab4018  
+> ****操作****：将英文大写改为小写  
 ----
 ## Web
 ### HTML
